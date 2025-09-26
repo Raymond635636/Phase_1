@@ -1,0 +1,50 @@
+{
+  "foodPosts": [
+    {
+      "id": 1,
+      "title": "Ugali",
+      "description": "Freshly cooked ugali, serves 8 people, perfect with sukuma wiki",
+      "location": "Mama Akinyi's Kitchen",
+      "availableUntil": "2025-09-27T14:00:00Z",
+      "claimed": false,
+      "image": "ugali.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Mandazi",
+      "description": "A sufuria of 10 soft mandazis",
+      "location": "Street Vendor",
+      "availableUntil": "2025-09-27T09:00:00Z",
+      "claimed": false,
+      "image": "madazi.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Githeri",
+      "description": "A pot of traditional githeri (maize and beans)",
+      "location": "Githunguri diner",
+      "availableUntil": "2025-09-27T12:30:00Z",
+      "claimed": false,
+      "image": "githeri.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Chapati",
+      "description": "Stack of 12 homemade, tender, soft chapatis",
+      "location": "Ann's kitchen",
+      "availableUntil": "2025-09-27T18:00:00Z",
+      "claimed": false,
+      "image": "chapati.jpg"
+
+    },
+    {
+      "id": 5,
+      "title": "Rice and Beans",
+      "description": "Family-size sinia of rice and beans",
+      "location": "Local Church",
+      "availableUntil": "2025-09-26T22:00:00Z",
+      "claimed": false,
+      "image": "riceandbeans.jpg"
+    }
+  ]
+}
